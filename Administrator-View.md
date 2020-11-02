@@ -9,3 +9,7 @@
 # View your CV
 
 ![](https://github.com/CVhp/ScreenShotsOnlineCV/blob/main/AdministratorView.PNG)
+
+# Home when user already connected 
+
+![](https://github.com/CVhp/ScreenShotsOnlineCV/blob/main/HomeUserConnected.PNG)
